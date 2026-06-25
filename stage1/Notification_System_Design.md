@@ -1,0 +1,2 @@
+Stage 1
+I've created the notification system by using a score which is calculcated based on the priority of events and the timestamp. I've added all the Notification objects in to the hashmap manually along with their score. But it can be added automatically in the map. I've added all the keys in the map into the list and sorted it using custom comparator and printed the top 10 notifications.
